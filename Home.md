@@ -36,3 +36,7 @@ FBasics stands for "Factions Basics". The plugin provides you with an essential 
 ## Links
 
 ### [Download Latest Development Build](https://github.com/Sudzzy/FBasics/raw/master/out/artifacts/FBasics_jar/FBasics.jar "Download Latest Development Build")
+
+### [Commands](https://github.com/Sudzzy/FBasics/wiki/Commands "Commands")
+
+### [Permissions](https://github.com/Sudzzy/FBasics/wiki/Permissions "Permissions")
