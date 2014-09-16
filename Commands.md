@@ -1,5 +1,3 @@
-##Commands
-
 |Command|Description|
 | ------------- | ------------- |
 |/crate balance|View your own balance|
